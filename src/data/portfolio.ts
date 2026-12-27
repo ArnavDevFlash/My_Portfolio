@@ -3,7 +3,6 @@ export const site = {
   role: "Senior Software Engineer · Applied AI Builder · Product Manager",
   location: "India",
   email: "arit765@gmail.com",
-  phone: "+91 8910628367",
   resumePath: "/resume.pdf",
   github: "https://github.com/",
   githubPlaceholder: true,
@@ -18,7 +17,7 @@ export const site = {
     "I sit at the intersection of engineering and product. For 9+ years I have designed and shipped B2B and B2B2C systems across enterprise SaaS, FinTech, healthcare, and cloud observability — from PostgreSQL and AWS backends to LLM evaluation pipelines and the product decisions that make those systems usable. I write production code, own discovery through delivery, and prototype quickly when a team needs a working answer more than a slide.",
   contactCta: "Have a complex system or product problem to solve? Let's talk.",
   contactNote:
-    "Currently based in India · Available for remote & hybrid opportunities.",
+    "I am available for UK (GMT/BST), USA (ET, CT, MT, PT), Africa (WAT, CAT, EAT, SAST), Canada (ET, CT, MT, PT), Asia (IST, GST, SGT, JST), and other time zones.",
 } as const;
 
 export const navLinks = [

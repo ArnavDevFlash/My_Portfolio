@@ -10,6 +10,8 @@ Replace [`public/resume.pdf`](public/resume.pdf) to update the Download Resume b
 
 GitHub currently points to a placeholder URL in the data file.
 
+The contact form sends client details to `arit765@gmail.com`. The first live submission can trigger a FormSubmit confirmation email; open that message and confirm the address so later inquiries arrive in the inbox.
+
 ## Run locally
 
 ```bash
