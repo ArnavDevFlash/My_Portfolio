@@ -24,7 +24,7 @@ export function Skills() {
     <section id="skills" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <SectionHeading
-          index="07"
+          index="08"
           eyebrow="Skills"
           title="Technical and product stack."
           description="Filter by the kind of work: backends, cloud, applied AI, or product craft."

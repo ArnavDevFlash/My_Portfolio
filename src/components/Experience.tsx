@@ -7,7 +7,7 @@ export function Experience() {
     <section id="experience" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <SectionHeading
-          index="06"
+          index="07"
           eyebrow="Experience"
           title="A decade of shipping across product and engineering."
         />

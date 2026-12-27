@@ -24,12 +24,6 @@ export function Footer() {
           >
             GitHub
           </a>
-          <a
-            href={`mailto:${site.email}`}
-            className="text-muted transition-colors hover:text-foreground"
-          >
-            Email
-          </a>
         </div>
       </div>
     </footer>

@@ -13,10 +13,10 @@ export function Pillars() {
     <section className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <SectionHeading
-          index="02"
+          index="03"
           eyebrow="Core pillars"
           title="Three ways I create leverage."
-          description="Backend scale, applied AI, and product judgment — used together so systems ship and get adopted."
+          description="Backend scale, applied AI, and product judgment used together so systems ship and get adopted."
         />
         <div className="grid gap-4 lg:grid-cols-3">
           {pillars.map((pillar) => {

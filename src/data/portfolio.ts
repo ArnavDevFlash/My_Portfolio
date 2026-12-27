@@ -2,7 +2,6 @@ export const site = {
   name: "Arnab Guha",
   role: "Senior Software Engineer · Applied AI Builder · Product Manager",
   location: "India",
-  email: "arit765@gmail.com",
   resumePath: "/resume.pdf",
   github: "https://github.com/",
   githubPlaceholder: true,
@@ -10,11 +9,11 @@ export const site = {
   availability:
     "Open to Senior Engineering, Applied AI & Product Leadership Roles",
   headline:
-    "Building high-throughput backends, practical AI systems, and products people actually adopt.",
+    "Building websites, web apps, ecommerce platforms, and applied AI systems people actually adopt.",
   subheadline:
-    "9+ years bridging hands-on full-stack & backend engineering (Node.js, TypeScript, PostgreSQL, AWS) with end-to-end product ownership and rapid prototyping.",
+    "9+ years of website design, web app development, ecommerce delivery, and applied AI work - bridging Node.js, TypeScript, PostgreSQL, and AWS with product ownership and rapid prototyping.",
   about:
-    "I sit at the intersection of engineering and product. For 9+ years I have designed and shipped B2B and B2B2C systems across enterprise SaaS, FinTech, healthcare, and cloud observability — from PostgreSQL and AWS backends to LLM evaluation pipelines and the product decisions that make those systems usable. I write production code, own discovery through delivery, and prototype quickly when a team needs a working answer more than a slide.",
+    "I sit at the intersection of engineering and product. For 9+ years I have designed and shipped websites, web apps, ecommerce flows, and B2B systems across enterprise SaaS, FinTech, healthcare, and cloud observability - from PostgreSQL and AWS backends to LLM evaluation pipelines and the product decisions that make those systems usable. I write production code, own discovery through delivery, and prototype quickly when a team needs a working answer more than a slide.",
   contactCta: "Have a complex system or product problem to solve? Let's talk.",
   contactNote:
     "I am available for UK (GMT/BST), USA (ET, CT, MT, PT), Africa (WAT, CAT, EAT, SAST), Canada (ET, CT, MT, PT), Asia (IST, GST, SGT, JST), and other time zones.",
@@ -22,11 +21,13 @@ export const site = {
 
 export const navLinks = [
   { href: "#about", label: "About" },
+  { href: "#services", label: "Services" },
   { href: "#architecture", label: "Architecture" },
   { href: "#case-studies", label: "Case Studies" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
+  { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Contact" },
 ] as const;
 
@@ -60,7 +61,7 @@ export const pillars = [
     id: "ai",
     title: "Applied AI & Evaluation",
     summary:
-      "Practical LLM systems with classification, retrieval, sanitization, and automated evaluation — not demos.",
+      "Practical LLM systems with classification, retrieval, sanitization, and automated evaluation - not demos.",
     items: [
       "Multi-agent workflows (CrewAI, LangChain)",
       "RAG (Pinecone)",
@@ -184,7 +185,7 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "Secure payment verification and audit workflows with clear UX, Plaid integrations, and compliance checklists.",
     problem:
-      "Institutional banking and enterprise audit users needed verification flows that were secure, understandable, and complete enough for compliance review — without burying operators in unclear steps.",
+      "Institutional banking and enterprise audit users needed verification flows that were secure, understandable, and complete enough for compliance review - without burying operators in unclear steps.",
     approach: [
       "Designed payment and audit verification flows, including UX copy that made each check and next action explicit.",
       "Integrated secure ACH and financial verification with Plaid for identity, account, income, and payment data.",

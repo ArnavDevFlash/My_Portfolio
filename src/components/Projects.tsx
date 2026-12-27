@@ -7,7 +7,7 @@ export function Projects() {
     <section id="projects" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <SectionHeading
-          index="05"
+          index="06"
           eyebrow="Projects"
           title="Client products and platforms I shipped on."
           description="Public product and client sites for the named apps behind this work."
