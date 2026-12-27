@@ -16,7 +16,7 @@ export function Architecture() {
     <section id="architecture" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <SectionHeading
-          index="03"
+          index="04"
           eyebrow="Architecture"
           title="Animated system designs behind the work."
           description="Switch between the core flows: ingestion, applied AI, healthcare real-time delivery, and FinTech verification."

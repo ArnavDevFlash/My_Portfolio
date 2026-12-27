@@ -1,4 +1,4 @@
-# Arnab Guha — Portfolio
+# Arnab Guha  Portfolio
 
 Personal portfolio for Arnab Guha, Senior Software Engineer, Applied AI Builder, and Product Manager.
 
@@ -11,6 +11,8 @@ Replace [`public/resume.pdf`](public/resume.pdf) to update the Download Resume b
 GitHub currently points to a placeholder URL in the data file.
 
 The contact form sends client details to `arit765@gmail.com`. The first live submission can trigger a FormSubmit confirmation email; open that message and confirm the address so later inquiries arrive in the inbox.
+
+SEO and AEO metadata, sitemap, robots, JSON-LD, FAQ copy, and `public/llms.txt` live alongside the portfolio content. Update [`src/lib/seo.ts`](src/lib/seo.ts) when the public positioning changes.
 
 ## Run locally
 

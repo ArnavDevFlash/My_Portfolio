@@ -32,7 +32,7 @@ export function CaseStudies() {
     <section id="case-studies" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <SectionHeading
-          index="04"
+          index="05"
           eyebrow="Case studies"
           title="Selected work with measurable outcomes."
           description="Open a study for the problem, architecture, stack, and impact."

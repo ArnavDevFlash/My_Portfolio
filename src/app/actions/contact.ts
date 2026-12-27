@@ -1,12 +1,13 @@
 "use server";
 
 import { headers } from "next/headers";
-import { site } from "@/data/portfolio";
 import {
   readContactFields,
   validateContactFields,
   type ContactFieldErrors,
 } from "@/lib/contact";
+
+const CONTACT_INBOX = "arit765@gmail.com";
 
 export type ContactState = {
   ok: boolean;
@@ -70,7 +71,7 @@ export async function sendContactMessage(
   }
 
   try {
-    const response = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+    const response = await fetch(`https://formsubmit.co/ajax/${CONTACT_INBOX}`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -107,8 +108,8 @@ export async function sendContactMessage(
       return {
         ok: false,
         message: needsActivation
-          ? "The inbox still needs a one-time confirmation. Please email arit765@gmail.com directly for now."
-          : "The message could not be sent. Email me directly at arit765@gmail.com.",
+          ? "The inbox still needs a one-time confirmation. Please try again later."
+          : "The message could not be sent. Please try again.",
       };
     }
 
@@ -120,7 +121,7 @@ export async function sendContactMessage(
     return {
       ok: false,
       message:
-        "The message could not be sent. Email me directly at arit765@gmail.com.",
+        "The message could not be sent. Please try again.",
     };
   }
 }

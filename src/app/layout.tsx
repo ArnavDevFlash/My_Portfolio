@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { site } from "@/data/portfolio";
+import { seoDescription, seoKeywords, seoTitle, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -17,23 +18,44 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: `${site.name} · Senior Software Engineer, Applied AI & Product`,
-  description: site.subheadline,
-  keywords: [
-    "Arnab Guha",
-    "Senior Software Engineer",
-    "Applied AI",
-    "Product Manager",
-    "Node.js",
-    "TypeScript",
-    "AWS",
-  ],
-  authors: [{ name: site.name }],
+  metadataBase: new URL(siteUrl),
+  title: seoTitle,
+  description: seoDescription,
+  keywords: [...seoKeywords],
+  authors: [{ name: site.name, url: siteUrl }],
+  creator: site.name,
+  publisher: site.name,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  verification: {
+    google: "yOckVUkKpBaCm3NjKz6b3uUgBXIqdkwyiODt66CTOSw",
+  },
   openGraph: {
-    title: `${site.name} · ${site.role}`,
-    description: site.headline,
+    title: seoTitle,
+    description: seoDescription,
+    url: "/",
+    siteName: `${site.name} Portfolio`,
+    locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: seoTitle,
+    description: seoDescription,
+  },
+  category: "technology",
 };
 
 const themeScript = `
